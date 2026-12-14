@@ -4,8 +4,8 @@ from rules import booking_status, can_book
 
 
 LIMIT_CASES = [
-    (20, 10, "booked"),  # example: normal booking
-    # add TC1 and TC2 here
+    (20, 3, "booked"),  # TC1: booking is still open at the boundary
+    (20, 2, "closed"),  # TC2: booking is closed just past the boundary
 ]
 
 SPECIAL_CASES = [
