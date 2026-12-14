@@ -9,8 +9,8 @@ LIMIT_CASES = [
 ]
 
 SPECIAL_CASES = [
-    (True, 5, "confirmed"),  # example: consent given
-    # add TC3 and TC4 here
+    (False, 47, "held"),  # TC3: consent can still arrive before 48 hours
+    (False, 48, "cancelled"),  # TC4: no consent at 48 hours cancels booking
 ]
 
 
