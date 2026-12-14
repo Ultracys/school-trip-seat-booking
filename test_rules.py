@@ -4,13 +4,13 @@ from rules import booking_status, can_book
 
 
 LIMIT_CASES = [
-    (20, 10, "booked"),  # example: normal booking
-    # add TC1 and TC2 here
+    (20, 3, "booked"),  # TC1: booking is still open at the boundary
+    (20, 2, "closed"),  # TC2: booking is closed just past the boundary
 ]
 
 SPECIAL_CASES = [
-    (True, 5, "confirmed"),  # example: consent given
-    # add TC3 and TC4 here
+    (False, 47, "held"),  # TC3: consent can still arrive before 48 hours
+    (False, 48, "cancelled"),  # TC4: no consent at 48 hours cancels booking
 ]
 
 
